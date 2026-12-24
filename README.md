@@ -13,7 +13,7 @@ I tested my own rules for an AI assistant, and they made it worse. The repo has 
 
 - **AIB, via Globant (lead PM):** a consumer lending platform with 2M+ customers. Application drop-off fell from 30% to 10%. I also built an AI compliance assistant that passed regulatory review first time.
 - **Kayanee, via Globant (lead PM):** took a Saudi wellness brand's shop and class booking from zero to launch.
-- **Arrival (PM):** production and procurement software for electric vehicle factories. Workflow efficiency rose 60%.
+- **Arrival (PM):** production and procurement software for electric vehicle factories. The number of reworks fell 60%.
 - **Eazyshow (first PM):** secure video chat and AI support for banks and insurers. Annual recurring revenue grew from $200K to $700K.
 
 ## What I've built
